@@ -1,5 +1,10 @@
 # @jaanjah/prettier-config
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.** The
+> `@jaanjah/prettier-config` package on npm is deprecated and will not receive
+> updates.
+
 [Prettier](https://prettier.io/) config for [JaanJah](https://github.com/JaanJah/)
 
 ## Usage
